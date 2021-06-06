@@ -1,6 +1,6 @@
 Documenation avec Doxygen avec rendu en html
 
-Télécharger le fichier html.zip : file:///C:/Users/mmgse/Desktop/html.zip
+Télécharger le fichier html.zip : [html](file:///C:/Users/mmgse/Desktop/html.zip)
 
 Décompresser le
 
